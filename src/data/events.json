@@ -1,0 +1,68 @@
+[
+  {
+    "id": "e1",
+    "title": "Annual Science Fest 2025 — 'EUREKA'",
+    "date": "2025-09-15",
+    "endDate": "2025-09-17",
+    "type": "academic",
+    "description": "A three-day extravaganza of science exhibitions, hackathons, quiz competitions, guest lectures by ISRO scientists, and robotics challenges.",
+    "image": "https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=600&h=400&fit=crop",
+    "location": "Main Campus Auditorium & Science Block",
+    "registrationOpen": true
+  },
+  {
+    "id": "e2",
+    "title": "National Debate Championship",
+    "date": "2025-08-22",
+    "endDate": "2025-08-23",
+    "type": "cultural",
+    "description": "Inter-college debate championship featuring 50+ colleges from across India. Topics on policy, ethics, and technology in education.",
+    "image": "https://images.unsplash.com/photo-1475721027785-f74eccf877e2?w=600&h=400&fit=crop",
+    "location": "Dr. Ambedkar Memorial Hall",
+    "registrationOpen": true
+  },
+  {
+    "id": "e3",
+    "title": "Alumni Homecoming 2025",
+    "date": "2025-12-20",
+    "endDate": "2025-12-20",
+    "type": "networking",
+    "description": "Annual alumni reunion with distinguished alumni talks, networking dinner, campus tour, and mentorship matchmaking for current students.",
+    "image": "https://images.unsplash.com/photo-1523580494863-6f3031224c94?w=600&h=400&fit=crop",
+    "location": "Heritage Quadrangle & Alumni Hall",
+    "registrationOpen": false
+  },
+  {
+    "id": "e4",
+    "title": "Placement Drive — TCS & Infosys",
+    "date": "2025-10-05",
+    "endDate": "2025-10-06",
+    "type": "placement",
+    "description": "On-campus recruitment drive by TCS and Infosys for final-year B.Sc CS and MBA students. Package range: ₹3.5 LPA – ₹8 LPA.",
+    "image": "https://images.unsplash.com/photo-1521791136064-7986c2920216?w=600&h=400&fit=crop",
+    "location": "Placement Cell, Admin Block",
+    "registrationOpen": true
+  },
+  {
+    "id": "e5",
+    "title": "Cultural Fest — 'RHYTHMS 2025'",
+    "date": "2025-11-10",
+    "endDate": "2025-11-12",
+    "type": "cultural",
+    "description": "Three days of music, dance, theatre, fashion, and art. Guest performances by national artists. Open to all colleges in the state.",
+    "image": "https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=600&h=400&fit=crop",
+    "location": "Open Air Theatre & Campus Grounds",
+    "registrationOpen": false
+  },
+  {
+    "id": "e6",
+    "title": "International Seminar on AI in Education",
+    "date": "2025-07-28",
+    "endDate": "2025-07-29",
+    "type": "academic",
+    "description": "Two-day international seminar featuring speakers from MIT, IIT Delhi, and NUS on the role of artificial intelligence in transforming higher education.",
+    "image": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=600&h=400&fit=crop",
+    "location": "Conference Center, Tower Block",
+    "registrationOpen": true
+  }
+]

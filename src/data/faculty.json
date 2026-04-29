@@ -1,0 +1,98 @@
+[
+  {
+    "id": "f1",
+    "name": "Dr. Priya Nair",
+    "title": "Head of Department — Science",
+    "department": "Science",
+    "qualification": "Ph.D. Quantum Physics, IIT Bombay",
+    "experience": "18 years",
+    "specialization": "Quantum Computing, Theoretical Physics",
+    "image": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&h=400&fit=crop&crop=face",
+    "bio": "Dr. Nair is a renowned physicist with over 50 published papers in international journals. Her research on quantum entanglement has been cited over 2,000 times.",
+    "email": "priya.nair@pridecollege.edu"
+  },
+  {
+    "id": "f2",
+    "name": "Prof. Ramesh Iyer",
+    "title": "Head of Department — Commerce",
+    "department": "Commerce",
+    "qualification": "M.Com, CA, CMA",
+    "experience": "22 years",
+    "specialization": "Corporate Finance, Taxation",
+    "image": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&h=400&fit=crop&crop=face",
+    "bio": "Prof. Iyer brings two decades of industry and academic expertise. Former CFO at Mahindra Finance, he bridges the gap between theoretical knowledge and practical application.",
+    "email": "ramesh.iyer@pridecollege.edu"
+  },
+  {
+    "id": "f3",
+    "name": "Dr. Ananya Sharma",
+    "title": "Head of Department — Computer Science",
+    "department": "Computer Science",
+    "qualification": "Ph.D. AI & ML, Stanford University",
+    "experience": "15 years",
+    "specialization": "Artificial Intelligence, Deep Learning",
+    "image": "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=400&h=400&fit=crop&crop=face",
+    "bio": "Dr. Sharma has worked at Google Research and Microsoft AI Labs. She leads the college's AI research center and has mentored over 200 students in tech careers.",
+    "email": "ananya.sharma@pridecollege.edu"
+  },
+  {
+    "id": "f4",
+    "name": "Prof. Vikram Desai",
+    "title": "Head of Department — Arts & Humanities",
+    "department": "Arts",
+    "qualification": "Ph.D. English Literature, JNU",
+    "experience": "20 years",
+    "specialization": "Post-Colonial Literature, Critical Theory",
+    "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop&crop=face",
+    "bio": "Prof. Desai is an acclaimed author and literary critic. His novel 'The Monsoon Letters' won the Sahitya Akademi Award. He has been a visiting professor at Oxford.",
+    "email": "vikram.desai@pridecollege.edu"
+  },
+  {
+    "id": "f5",
+    "name": "Dr. Meera Krishnan",
+    "title": "Head of Department — Management",
+    "department": "Management",
+    "qualification": "Ph.D. Management, IIM Ahmedabad",
+    "experience": "16 years",
+    "specialization": "Strategic Management, Entrepreneurship",
+    "image": "https://images.unsplash.com/photo-1594744803329-e58b31de8bf5?w=400&h=400&fit=crop&crop=face",
+    "bio": "Dr. Krishnan is a Harvard Business School alumna with extensive consulting experience at McKinsey & Company. She directs the college's Entrepreneurship Development Cell.",
+    "email": "meera.krishnan@pridecollege.edu"
+  },
+  {
+    "id": "f6",
+    "name": "Prof. Suresh Kulkarni",
+    "title": "Professor — Mathematics",
+    "department": "Science",
+    "qualification": "Ph.D. Pure Mathematics, TIFR",
+    "experience": "25 years",
+    "specialization": "Number Theory, Cryptography",
+    "image": "https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400&h=400&fit=crop&crop=face",
+    "bio": "Prof. Kulkarni is one of India's foremost mathematicians. He has served on the editorial board of the Indian Journal of Mathematics and mentored several UPSC toppers.",
+    "email": "suresh.kulkarni@pridecollege.edu"
+  },
+  {
+    "id": "f7",
+    "name": "Dr. Fatima Begum",
+    "title": "Associate Professor — Biotechnology",
+    "department": "Science",
+    "qualification": "Ph.D. Molecular Biology, NCBS Bangalore",
+    "experience": "12 years",
+    "specialization": "Genetic Engineering, CRISPR Technology",
+    "image": "https://images.unsplash.com/photo-1551836022-deb4988cc6c0?w=400&h=400&fit=crop&crop=face",
+    "bio": "Dr. Begum's groundbreaking work on CRISPR applications in crop improvement has been published in Nature and Science. She leads the college's Biotech Research Center.",
+    "email": "fatima.begum@pridecollege.edu"
+  },
+  {
+    "id": "f8",
+    "name": "Prof. Arjun Menon",
+    "title": "Associate Professor — Marketing",
+    "department": "Management",
+    "qualification": "MBA, Ph.D. Marketing, ISB Hyderabad",
+    "experience": "14 years",
+    "specialization": "Digital Marketing, Consumer Behavior",
+    "image": "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=400&h=400&fit=crop&crop=face",
+    "bio": "Prof. Menon brings real-world marketing experience from stints at Unilever and Procter & Gamble. His digital marketing course is among the most popular electives.",
+    "email": "arjun.menon@pridecollege.edu"
+  }
+]

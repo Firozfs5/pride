@@ -1,0 +1,52 @@
+[
+  {
+    "id": "t1",
+    "name": "Aditya Raghavan",
+    "course": "B.Sc Computer Science",
+    "batch": "2020-2023",
+    "currentRole": "Software Engineer at Google",
+    "quote": "Pride College didn't just teach me to code — it taught me to think. The AI lab and Dr. Sharma's mentorship shaped my entire career.",
+    "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&h=200&fit=crop&crop=face",
+    "rating": 5
+  },
+  {
+    "id": "t2",
+    "name": "Sneha Patel",
+    "course": "MBA — Marketing",
+    "batch": "2019-2021",
+    "currentRole": "Brand Manager at Hindustan Unilever",
+    "quote": "The MBA program at Pride is transformative. The case-study approach and the HUL internship — every experience was world-class.",
+    "image": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200&h=200&fit=crop&crop=face",
+    "rating": 5
+  },
+  {
+    "id": "t3",
+    "name": "Rohan Kulkarni",
+    "course": "B.Com with CA",
+    "batch": "2018-2021",
+    "currentRole": "Chartered Accountant, Deloitte",
+    "quote": "I cleared my CA exams while studying at Pride. The integrated coaching and supportive environment made it possible.",
+    "image": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=200&h=200&fit=crop&crop=face",
+    "rating": 5
+  },
+  {
+    "id": "t4",
+    "name": "Kavya Subramaniam",
+    "course": "B.A English Literature",
+    "batch": "2017-2020",
+    "currentRole": "Senior Editor, Penguin Random House India",
+    "quote": "Prof. Desai opened my eyes to the power of storytelling. The creative writing workshops gave me experiences I'll cherish forever.",
+    "image": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=200&h=200&fit=crop&crop=face",
+    "rating": 5
+  },
+  {
+    "id": "t5",
+    "name": "Dr. Arjun Bhat",
+    "course": "M.Sc Physics",
+    "batch": "2016-2018",
+    "currentRole": "Postdoctoral Researcher, CERN",
+    "quote": "From Pride College to CERN — Dr. Nair's physics lectures ignited a fire in me. The research culture here is unmatched.",
+    "image": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=200&h=200&fit=crop&crop=face",
+    "rating": 5
+  }
+]

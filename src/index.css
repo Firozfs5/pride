@@ -1,0 +1,83 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    @apply bg-white text-gray-800 dark:bg-gray-950 dark:text-gray-100;
+    font-family: 'Inter', sans-serif;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: 'Playfair Display', serif;
+  }
+
+  ::selection {
+    @apply bg-secondary/30 text-primary;
+  }
+}
+
+@layer components {
+  .section-wrapper {
+    @apply py-20 md:py-28 px-4 max-w-7xl mx-auto;
+  }
+
+  .section-heading {
+    @apply font-serif text-4xl md:text-5xl text-primary dark:text-white mb-4;
+  }
+
+  .gold-underline::after {
+    content: '';
+    @apply block w-16 h-1 bg-secondary mt-3;
+  }
+
+  .card-base {
+    @apply bg-white dark:bg-gray-900 rounded-2xl shadow-sm border border-gray-100 dark:border-gray-800 overflow-hidden;
+  }
+
+  .btn-primary {
+    @apply bg-primary text-white px-8 py-3 rounded-full font-medium hover:bg-primary-light transition-colors duration-300;
+  }
+
+  .btn-outline {
+    @apply border-2 border-primary text-primary px-8 py-3 rounded-full font-medium hover:bg-primary hover:text-white transition-colors duration-300 dark:border-white dark:text-white dark:hover:bg-white dark:hover:text-primary;
+  }
+
+  .btn-ghost {
+    @apply text-primary px-6 py-3 rounded-full font-medium hover:bg-primary/5 transition-colors duration-300 dark:text-white dark:hover:bg-white/10;
+  }
+
+  .glass-card {
+    @apply backdrop-blur-md bg-white/10 dark:bg-gray-900/30 border border-white/20 dark:border-gray-700/30 rounded-2xl;
+  }
+
+  .label-tag {
+    @apply text-xs font-medium tracking-widest uppercase text-secondary;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  @apply bg-gray-100 dark:bg-gray-900;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-gray-300 dark:bg-gray-700 rounded-full;
+}
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-gray-400 dark:bg-gray-600;
+}

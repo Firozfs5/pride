@@ -1,0 +1,42 @@
+[
+  {
+    "id": "n1",
+    "title": "Pride College Ranked #1 in State University Examination Results",
+    "excerpt": "Our students have secured the top 10 positions in the state university exams for the third consecutive year, with a 98.5% pass rate.",
+    "date": "2025-06-15",
+    "category": "achievements",
+    "image": "https://images.unsplash.com/photo-1523050854058-8df90110c476?w=600&h=400&fit=crop",
+    "author": "Dr. Rajesh Kumar, Principal",
+    "content": "Pride First Grade College continues its legacy of academic excellence. In the recently declared state university results, our students have secured the top 10 positions across all faculties. The overall pass rate stands at an impressive 98.5%, making this the best result in the college's 50-year history. The Science department achieved a 100% pass rate, with 45 students scoring distinction. The Commerce department saw 32 students clear their CA Foundation exams in the first attempt. These results reflect the dedication of our faculty and the relentless pursuit of excellence by our students."
+  },
+  {
+    "id": "n2",
+    "title": "New AI Research Lab Inaugurated by ISRO Chairman",
+    "excerpt": "State-of-the-art artificial intelligence laboratory equipped with GPU clusters and robotic systems, inaugurated by Dr. S. Somanath.",
+    "date": "2025-05-20",
+    "category": "infrastructure",
+    "image": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=600&h=400&fit=crop",
+    "author": "Prof. Ananya Sharma",
+    "content": "The new AI Research Lab at Pride College represents a ₹2 crore investment in cutting-edge technology. Equipped with NVIDIA A100 GPU clusters, advanced robotic arms, and IoT sensor arrays, the lab will support research in machine learning, computer vision, and natural language processing. ISRO Chairman Dr. S. Somanath inaugurated the facility and praised the college's commitment to fostering innovation."
+  },
+  {
+    "id": "n3",
+    "title": "International MOU Signed with University of Leeds",
+    "excerpt": "Exchange program and joint research initiatives with the University of Leeds to begin from the next academic year.",
+    "date": "2025-04-10",
+    "category": "partnerships",
+    "image": "https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=600&h=400&fit=crop",
+    "author": "Admin Office",
+    "content": "Pride College has signed a Memorandum of Understanding with the University of Leeds, UK, establishing a student exchange program and collaborative research projects. Under this agreement, 20 students per year will have the opportunity to spend a semester at Leeds, while faculty members will engage in joint publications and conferences."
+  },
+  {
+    "id": "n4",
+    "title": "Campus Sustainability Initiative Wins National Green Award",
+    "excerpt": "Our zero-waste campus initiative and solar energy project recognized at the National Green Campus Awards 2025.",
+    "date": "2025-03-28",
+    "category": "campus",
+    "image": "https://images.unsplash.com/photo-1497436072909-60f360e1d4b1?w=600&h=400&fit=crop",
+    "author": "Green Committee",
+    "content": "Pride College's commitment to sustainability has been recognized nationally. Our campus now runs on 70% solar energy, has achieved zero-waste status through comprehensive recycling programs, and maintains a 15-acre biodiversity garden."
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "id": "a1",
+    "name": "Sundar Pichai",
+    "batch": "1993-1996",
+    "course": "B.Sc Computer Science",
+    "currentRole": "CEO, Alphabet Inc.",
+    "image": "https://images.unsplash.com/photo-1560250097-0b93528c311a?w=300&h=300&fit=crop&crop=face",
+    "achievement": "Leading one of the world's most valuable companies"
+  },
+  {
+    "id": "a2",
+    "name": "Dr. Lakshmi Menon",
+    "batch": "1998-2001",
+    "course": "M.Sc Physics",
+    "currentRole": "Research Scientist, NASA JPL",
+    "image": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=300&h=300&fit=crop&crop=face",
+    "achievement": "Contributed to Mars Rover navigation systems"
+  },
+  {
+    "id": "a3",
+    "name": "Rajiv Malhotra",
+    "batch": "2000-2002",
+    "course": "MBA",
+    "currentRole": "Founder & CEO, GreenTech Ventures",
+    "image": "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=300&h=300&fit=crop&crop=face",
+    "achievement": "Built a $500M clean energy company"
+  },
+  {
+    "id": "a4",
+    "name": "Priya Raghunathan",
+    "batch": "2005-2008",
+    "course": "B.A English Literature",
+    "currentRole": "Bestselling Author & Screenwriter",
+    "image": "https://images.unsplash.com/photo-1594744803329-e58b31de8bf5?w=300&h=300&fit=crop&crop=face",
+    "achievement": "Published 6 novels, 2 adapted to films"
+  },
+  {
+    "id": "a5",
+    "name": "Arun Joshi",
+    "batch": "2002-2005",
+    "course": "B.Com with CA",
+    "currentRole": "Partner, Ernst & Young India",
+    "image": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=300&h=300&fit=crop&crop=face",
+    "achievement": "Youngest partner in EY India's history"
+  }
+]

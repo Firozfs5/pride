@@ -1,0 +1,73 @@
+import { motion } from 'framer-motion';
+import { Link } from 'react-router-dom';
+import newsData from '../../data/news.json';
+import { formatDate } from '../../utils/formatDate';
+import Badge from '../../components/ui/Badge';
+
+const containerVariants = {
+  animate: { transition: { staggerChildren: 0.1 } },
+};
+
+const cardVariants = {
+  initial: { opacity: 0, y: 20 },
+  animate: { opacity: 1, y: 0 },
+};
+
+export default function NewsPreview() {
+  const latest = newsData.slice(0, 3);
+
+  return (
+    <section className="py-20 md:py-28 bg-gray-50 dark:bg-gray-900/50">
+      <div className="max-w-7xl mx-auto px-4">
+        <motion.div
+          initial={{ opacity: 0, y: 40 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, margin: '-80px' }}
+          transition={{ duration: 0.6 }}
+          className="text-center mb-12"
+        >
+          <span className="label-tag">Latest Updates</span>
+          <h2 className="section-heading gold-underline mx-auto w-fit mt-2">News & Highlights</h2>
+        </motion.div>
+
+        <motion.div
+          variants={containerVariants}
+          initial="initial"
+          whileInView="animate"
+          viewport={{ once: true }}
+          className="grid grid-cols-1 md:grid-cols-3 gap-8"
+        >
+          {latest.map((news) => (
+            <motion.div key={news.id} variants={cardVariants}>
+              <Link to="/news">
+                <motion.article whileHover={{ y: -6 }} className="card-base h-full flex flex-col group">
+                  <div className="relative h-48 overflow-hidden">
+                    <img
+                      src={news.image}
+                      alt={news.title}
+                      className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                      loading="lazy"
+                      width={600}
+                      height={400}
+                    />
+                    <div className="absolute top-3 left-3">
+                      <Badge>{news.category}</Badge>
+                    </div>
+                  </div>
+                  <div className="p-6 flex-1 flex flex-col">
+                    <time className="text-xs text-gray-400 mb-2">{formatDate(news.date)}</time>
+                    <h3 className="font-serif text-lg font-semibold text-primary dark:text-white mb-2 line-clamp-2">{news.title}</h3>
+                    <p className="text-sm text-gray-500 dark:text-gray-400 flex-1 line-clamp-3">{news.excerpt}</p>
+                    <span className="mt-4 text-sm font-medium text-secondary group-hover:text-secondary-dark transition-colors">
+                      Read More →
+                    </span>
+                  </div>
+                </motion.article>
+              </Link>
+            </motion.div>
+          ))}
+        </motion.div>
+      </div>
+    </section>
+  );
+}
