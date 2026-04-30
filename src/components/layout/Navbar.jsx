@@ -71,7 +71,7 @@ export default function Navbar() {
             </Link>
 
             {/* Desktop Nav */}
-            <div className="hidden lg:flex items-center gap-1">
+            <div className="hidden lg:flex items-center gap-2">
               {PRIMARY_LINKS.map((link) => (
                 <NavItem key={link.path} link={link} location={location} hoveredLink={hoveredLink} setHoveredLink={setHoveredLink} />
               ))}
@@ -84,7 +84,7 @@ export default function Navbar() {
               >
                 <button
                   className={cn(
-                    'px-3 xl:px-4 py-2 text-[13px] font-medium rounded-xl transition-all duration-200 flex items-center gap-1',
+                    'px-4 xl:px-5 py-2 text-[13px] font-medium rounded-xl transition-all duration-200 flex items-center gap-1',
                     MORE_LINKS.some(l => location.pathname === l.path)
                       ? 'text-secondary'
                       : 'text-white/50 hover:text-white'
@@ -322,7 +322,7 @@ function NavItem({ link, location, hoveredLink, setHoveredLink }) {
       <Link
         to={link.path}
         className={cn(
-          'relative px-3 xl:px-4 py-2 text-[13px] font-medium rounded-xl transition-all duration-200',
+          'relative px-4 xl:px-5 py-2 text-[13px] font-medium rounded-xl transition-all duration-200',
           isActive ? 'text-secondary' : 'text-white/50 hover:text-white'
         )}
       >
