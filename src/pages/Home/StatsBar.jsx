@@ -10,13 +10,13 @@ const stats = [
 
 export default function StatsBar() {
   return (
-    <section className="relative -mt-16 z-20 px-4">
+    <section className="relative -mt-12 sm:-mt-16 z-20 px-4 sm:px-6" aria-label="Key statistics">
       <motion.div
         initial={{ opacity: 0, y: 40 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true }}
         transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
-        className="max-w-5xl mx-auto backdrop-blur-md bg-white/10 dark:bg-gray-900/30 border border-white/20 dark:border-gray-700/30 rounded-2xl shadow-2xl"
+        className="max-w-5xl mx-auto bg-primary dark:bg-gray-900 rounded-2xl shadow-2xl border border-primary-light/20 dark:border-gray-700/30"
       >
         <div className="grid grid-cols-2 md:grid-cols-4 divide-x divide-white/10">
           {stats.map((stat, i) => (
@@ -26,13 +26,13 @@ export default function StatsBar() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: i * 0.1 }}
-              className="p-6 md:p-8 text-center"
+              className="p-5 sm:p-6 md:p-8 text-center"
             >
-              <div className="text-2xl mb-2">{stat.icon}</div>
-              <div className="font-serif text-3xl md:text-4xl font-bold text-white dark:text-white">
+              <div className="text-xl sm:text-2xl mb-2" aria-hidden="true">{stat.icon}</div>
+              <div className="font-serif text-2xl sm:text-3xl md:text-4xl font-bold text-white">
                 <CountUp end={stat.value} suffix={stat.suffix} />
               </div>
-              <div className="text-sm text-white/70 dark:text-gray-400 mt-1 font-medium">{stat.label}</div>
+              <div className="text-xs sm:text-sm text-white/70 mt-1 font-medium">{stat.label}</div>
             </motion.div>
           ))}
         </div>
